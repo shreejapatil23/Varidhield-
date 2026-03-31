@@ -1,0 +1,6 @@
+@echo off
+echo Starting VeriShield (Emergency Mode)...
+echo.
+echo Attempting direct node execution...
+node node_modules/next/dist/bin/next dev -p 3005
+pause
